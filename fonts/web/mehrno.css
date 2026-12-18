@@ -1,0 +1,15 @@
+/* SIL OFL 1.1. Keep OFL.txt with the fonts when redistributing. */
+@font-face {
+  font-family: "Mehrno";
+  src: url("Mehrno-Variable.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Mehrno FD";
+  src: url("MehrnoFD-Variable.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+}
