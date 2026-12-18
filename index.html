@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf6eb">
+  <meta name="description" content="مهرنو، قلم آزاد فارسی برای متن، نامه و کتاب. نوشتهٔ خودتان را امتحان کنید و نسخه‌های نصبی، متغیر و وب را رایگان بگیرید.">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'none'; frame-src 'none'; object-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; connect-src 'self' https://mempool.space https://blockstream.info https://toncenter.com https://tonapi.io https://api.trongrid.io https://*.blockscout.com https://explorer.optimism.io https://api.routescan.io https://*.publicnode.com">
+  <meta property="og:title" content="مِهرنو | قلم آزاد فارسی">
+  <meta property="og:description" content="برای خواندن، برای نوشتن. آزمایش و دریافت رایگان قلم مهرنو با چهار وزن و نسخهٔ متغیر.">
+  <meta property="og:image" content="https://blackestwhite.github.io/mehrno/assets/mehrno.png">
+  <meta property="og:image:alt" content="نمونهٔ حروف و اعداد فارسی مهرنو">
+  <meta property="og:url" content="https://blackestwhite.github.io/mehrno/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:creator" content="@akbarithm">
+  <link rel="canonical" href="https://blackestwhite.github.io/mehrno/">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/web/Mehrno-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="fonts/web/mehrno.css">
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="assets/showcase.js"></script>
+  <script type="module" src="assets/support.mjs"></script>
+  <title>مِهرنو | آزمایش و دانلود رایگان قلم فارسی</title>
+</head>
+<body>
+<a class="skip" href="#main">رفتن به متن</a>
+<header class="wrap top" id="top">
+  <a class="brand" href="#top" aria-label="مهرنو، ابتدای صفحه"><img src="assets/mark.svg" alt="" width="42" height="42"><span lang="en" dir="ltr">MEHRNO</span></a>
+  <nav aria-label="دسترسی سریع">
+    <a href="#try">آزمایش قلم</a><a href="#read">نمونه‌ها</a><a href="#download">دانلود</a><a href="#support">حمایت</a>
+  </nav>
+  <a href="https://github.com/blackestwhite/mehrno" class="repo" dir="ltr" lang="en">GitHub <span aria-hidden="true">↗</span></a>
+</header>
+<main id="main">
+  <section class="wrap hero" aria-labelledby="name">
+    <div class="art">
+      <div class="word"><h1 id="name">مِهرنو</h1></div>
+      <div class="artline"><span>نسخهٔ آزمایشی ۰٫۲٫۰</span><span lang="en" dir="ltr">400 — 700 &nbsp; / &nbsp; Variable</span></div>
+    </div>
+    <div class="intro">
+      <p class="eyebrow">قلم آزاد فارسی</p>
+      <h2>برای خواندن، <br>برای نوشتن.</h2>
+      <p>مهرنو را برای سطرهای کتاب، نامه‌های رسمی و متن روی صفحه ساخته‌ایم. با چهار وزن و یک نسخهٔ متغیر، رایگان برای استفادهٔ شخصی و تجاری.</p>
+      <div class="actions">
+        <a class="button" download href="downloads/Mehrno-0.2.0.zip">دانلود قلم <span aria-hidden="true">↓</span></a>
+        <a class="under" href="#try">با متن خودتان امتحان کنید</a>
+      </div>
+    </div>
+  </section>
+  <section id="try" class="lab" aria-labelledby="lab-heading">
+    <div class="wrap">
+      <div class="section-top">
+        <h2 id="lab-heading">آزمایش قلم</h2>
+        <div class="choices" id="presets" role="group" aria-label="متن آماده">
+          <button type="button" data-preset="story" aria-pressed="true">داستان</button>
+          <button type="button" data-preset="letter" aria-pressed="false">نامه</button>
+          <button type="button" data-preset="digits" aria-pressed="false">اعداد</button>
+          <button type="button" data-preset="alphabet" aria-pressed="false">الفبا</button>
+        </div>
+      </div>
+      <label class="sr" for="editor">متن شما برای آزمایش قلم</label>
+      <textarea id="editor" dir="auto" spellcheck="false" maxlength="4000" rows="3" placeholder="اینجا بنویسید…" aria-describedby="hint">کافی بود درِ چوبی حیاط را باز کنی تا صدای آب را بشنوی. دو درخت توت کنار حوض قد کشیده بودند و سایهٔ شاخه‌ها تا پله‌های ایوان می‌رسید.</textarea>
+      <div class="lab-caption"><span id="hint">برای تغییر متن، روی نوشته کلیک کنید. متن روی همین دستگاه می‌ماند.</span><button type="button" id="reset">بازنشانی <span aria-hidden="true">↺</span></button></div>
+      <div class="settings">
+        <label for="weight"><span>وزن <output id="out-weight">۴۰۰</output></span><input id="weight" type="range" dir="ltr" min="400" max="700" step="1" value="400"></label>
+        <label for="size"><span>اندازه <output id="out-size">۳۸ پیکسل</output></span><input id="size" type="range" dir="ltr" min="14" max="88" value="38"></label>
+        <label for="leading"><span>فاصلهٔ سطر <output id="out-leading">۱٫۸</output></span><input id="leading" type="range" dir="ltr" min="1.25" max="2.6" step=".05" value="1.8"></label>
+        <div class="options">
+          <label><input id="fd" type="checkbox">نمایش همهٔ ارقام به فارسی</label>
+          <label><input id="pnum" type="checkbox">ارقام با عرض متناسب</label>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="wrap block" id="read" aria-labelledby="read-heading">
+    <div class="section-top"><h2 id="read-heading">روی کاغذ و صفحه</h2><a class="under" href="assets/Mehrno-Specimen.pdf">نمونهٔ چاپی دوصفحه‌ای <span aria-hidden="true">↗</span></a></div>
+    <div class="samples">
+      <article>
+        <p class="eyebrow">یک بند از داستان</p>
+        <h3>خانه‌ای که کتابخانه شد</h3>
+        <p>پیرمردِ کتابدار هر صبح پیش از آنکه پنجره‌ها را باز کند، روی میزِ نزدیک در یک کتاب می‌گذاشت. لای آن تکه‌کاغذی بود با یک جمله از همان کتاب. بچه‌های محله زودتر از همه می‌آمدند تا ببینند امروز نوبت کدام قصه است.</p>
+        <p>یک روز کاغذ را سفید گذاشت. دخترکی که هنوز کیف مدرسه‌اش را زمین نگذاشته بود، مدادی برداشت و نوشت «کافی بود درِ چوبی حیاط را باز کنی تا صدای آب را بشنوی.»</p>
+      </article>
+      <div class="weights" aria-label="مقایسهٔ وزن‌ها">
+        <div><p>رنگِ روشنِ کاغذ</p><span>معمولی <bdi>400</bdi></span></div>
+        <div><p>رنگِ روشنِ کاغذ</p><span>متوسط <bdi>500</bdi></span></div>
+        <div><p>رنگِ روشنِ کاغذ</p><span>نیمه‌ضخیم <bdi>600</bdi></span></div>
+        <div><p>رنگِ روشنِ کاغذ</p><span>ضخیم <bdi>700</bdi></span></div>
+      </div>
+    </div>
+    <div class="samples smalls">
+      <article>
+        <p class="eyebrow">نامهٔ اداری</p>
+        <h3>درخواست بررسی شیوه‌نامه</h3>
+        <p>همکاران گرامی،<br>خواهشمند است دیدگاه‌های خود را تا پایان وقت اداری روز چهارشنبه به دبیرخانه اعلام کنید. نشست بررسی پیشنهادها ساعت ۱۰:۳۰ روز شنبه در تالار مطالعه برگزار خواهد شد.</p>
+      </article>
+      <article>
+        <p class="eyebrow">رقم‌های هم‌عرض برای جدول</p>
+        <h3>۰۱۲۳۴۵۶۷۸۹</h3>
+        <table class="numbers"><caption class="sr">جدول نمونهٔ اعداد</caption>
+          <tbody><tr><th scope="row">بهای کتاب</th><td>۱٬۲۵۰٬۰۰۰ ریال</td></tr>
+          <tr><th scope="row">تخفیف نمایشگاه</th><td>۱۲٫۵٪</td></tr>
+          <tr><th scope="row">مبلغ نهایی</th><td>۱٬۰۹۳٬۷۵۰ ریال</td></tr></tbody>
+        </table>
+      </article>
+    </div>
+  </section>
+  <section class="download" id="download" aria-labelledby="download-heading">
+    <div class="wrap split">
+      <div>
+        <h2 id="download-heading">دریافت مهرنو</h2>
+        <p>بستهٔ کامل شامل نسخه‌های نصبی، وب‌فونت، راهنمای نصب، مجوز و نمونهٔ چاپی است.</p>
+        <a class="button" download href="downloads/Mehrno-0.2.0.zip">دانلود بستهٔ کامل <bdi>ZIP ↓</bdi></a>
+        <small>نسخهٔ ۰٫۲٫۰ &nbsp; · &nbsp; حدود ۱٫۹ مگابایت</small>
+      </div>
+      <div class="files">
+        <a download href="fonts/ttf/Mehrno-Regular.ttf"><span>وزن معمولی برای نصب</span><bdi>Regular · TTF ↓</bdi></a>
+        <a download href="fonts/variable/Mehrno-Variable.ttf"><span>نسخهٔ متغیر</span><bdi>Variable · TTF ↓</bdi></a>
+        <a download href="fonts/variable/MehrnoFD-Variable.ttf"><span>همهٔ اعداد فارسی</span><bdi>FD · TTF ↓</bdi></a>
+        <a download href="fonts/web/Mehrno-Variable.woff2"><span>وب‌فونت متغیر</span><bdi>WOFF2 ↓</bdi></a>
+        <a href="https://github.com/blackestwhite/mehrno/tree/master/fonts"><span>همهٔ فایل‌ها و وزن‌ها</span><bdi>GitHub ↗</bdi></a>
+      </div>
+    </div>
+  </section>
+  <section id="support" class="wrap block" aria-labelledby="support-heading">
+    <div class="section-top">
+      <h2 id="support-heading">حمایت از مهرنو</h2>
+      <a class="under" href="#receipts">مشاهدهٔ دریافتی‌ها <span aria-hidden="true">↓</span></a>
+    </div>
+    <p class="support-lead">استفاده از مهرنو رایگان است. اگر این قلم به کارتان آمده، می‌توانید به ادامهٔ طراحی حروف و آزمودن نسخه‌های تازه کمک کنید.</p>
+    <div id="support-ui" hidden>
+      <div class="give">
+        <div class="give-input">
+          <div class="selects">
+            <label for="network">شبکه<select id="network" dir="ltr"></select></label>
+            <label for="coin">دارایی<select id="coin" dir="ltr"></select></label>
+          </div>
+          <p id="network-note"></p>
+          <p class="warning">پیش از ارسال، شبکه و نشانی را در کیف پول خود دوباره بررسی کنید. کد QR فقط نشانی را دارد.</p>
+        </div>
+        <div class="address-block">
+          <div class="qr"><img id="qr" width="154" height="154" alt=""></div>
+          <div class="destination">
+            <h3 id="pay-label" dir="ltr"></h3>
+            <code dir="ltr" id="address"></code>
+            <button type="button" class="button" id="copy">کپی نشانی</button>
+            <span id="copy-message" role="status"></span>
+          </div>
+          <div class="links"><a id="explorer" class="under" rel="noopener noreferrer" target="_blank">نشانی در مرورگر شبکه ↗</a><a id="contract" class="under" target="_blank" rel="noopener noreferrer" hidden>بررسی قرارداد توکن ↗</a></div>
+        </div>
+      </div>
+      <div id="receipts" class="receipts">
+        <div class="section-top"><h3>واریزهای ثبت‌شده</h3><button type="button" id="refresh" class="under">به‌روزرسانی</button></div>
+        <p id="report" role="status" aria-live="polite">در حال آماده‌سازی گزارش…</p>
+        <div id="totals" dir="ltr"></div>
+        <p class="caption">جمع واریزهای مستقیمِ قابل‌خواندن برای هر دارایی جداست. ماندهٔ فعلی و ردیف‌های ناموجود در جمع وارد نمی‌شوند. این نشانی‌ها عمومی‌اند و واریزی‌های ناخواسته هم می‌توانند در گزارش دیده شوند.</p>
+        <details id="breakdown"><summary>جزئیات هر شبکه و دارایی</summary>
+          <table class="ledger"><thead><tr><th>شبکه</th><th>دارایی</th><th>مقدار</th><th>نوع داده</th></tr></thead><tbody id="history"></tbody></table>
+        </details>
+        <p class="caption">با نمایش این بخش، مرورگر سوابق نشانی‌های عمومی پروژه را از سرویس‌های شبکه می‌خواند. نیازی به اتصال کیف پول نیست. <a class="under" href="https://github.com/blackestwhite/mehrno/blob/master/SUPPORT.md">منابع و روش محاسبه</a></p>
+      </div>
+    </div>
+    <p id="fallback">برای انتخاب شبکه و نمایش زندهٔ واریزها جاوااسکریپت لازم است. <a class="under" href="https://github.com/blackestwhite/mehrno/blob/master/SUPPORT.md">مشاهدهٔ نشانی‌ها در گیت‌هاب</a></p>
+  </section>
+  <section class="wrap about block" aria-labelledby="about-heading">
+    <h2 id="about-heading">دربارهٔ قلم</h2>
+    <p>پایهٔ مهرنو، قلم آزاد <bdi>Noto Naskh Arabic</bdi> است. دنبالهٔ «ر» و «و»، کاسهٔ «ی» و «ن»، فرم میانی «ه»، نقطه‌ها و اعداد را برای متن فارسی دوباره طراحی کرده‌ایم. اگر در یک ترکیب ایرادی پیدا کردید، تصویر و واژهٔ نمونه را همراه نام برنامه و وزن قلم بفرستید.</p>
+    <div class="about-links">
+      <a class="under" href="https://github.com/blackestwhite/mehrno/issues/new">گزارش ایراد</a>
+      <a class="under" href="https://github.com/blackestwhite/mehrno/tree/master/sources">کد و منابع طراحی</a>
+      <a class="under" href="OFL.txt">مجوز آزاد قلم</a>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">
+  <div class="foot-top"><a class="brand" href="#top"><img src="assets/mark.svg" alt="" width="38" height="38">مِهرنو</a><p>پروژه‌ای از مهدی اکبری</p></div>
+  <div class="social">
+    <a href="https://t.me/byakbari">کانال تلگرام <bdi>@byakbari</bdi></a>
+    <a href="https://t.me/blackestwhite">تلگرام <bdi>@blackestwhite</bdi></a>
+    <a href="https://x.com/akbarithm">توییتر / ایکس <bdi>@akbarithm</bdi></a>
+  </div>
+</div></footer>
+</body></html>

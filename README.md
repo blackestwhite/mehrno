@@ -8,6 +8,8 @@
 
 ![مهرنو، قلم آزاد فارسی](assets/mehrno.png)
 
+**[آزمایش زندهٔ مهرنو](https://blackestwhite.github.io/mehrno/#try)** · [حمایت مالی](https://blackestwhite.github.io/mehrno/#support) · [گزارش دریافتی‌ها](https://blackestwhite.github.io/mehrno/#receipts)
+
 ## کدام فایل برای من مناسب است؟
 
 - **برای Word و برنامه‌های اداری** چهار فایل [نسخهٔ ثابت](fonts/ttf) را نصب کنید. وزن‌ها معمولی، متوسط، نیمه‌ضخیم و ضخیم هستند.
@@ -40,6 +42,10 @@
 
 آزمون‌ها اتصال حروف فارسی، برخورد نقطه‌ها و اعراب، صحت فایل‌ها و انطباق نسخه‌های ثابت و متغیر را می‌سنجند. اگر ایرادی دیدید، [همین‌جا گزارش کنید](https://github.com/blackestwhite/mehrno/issues/new). یک واژهٔ نمونه، تصویر، نام برنامه، اندازه و وزن قلم به بازسازی مشکل کمک می‌کند.
 
+## حمایت از توسعهٔ قلم
+
+[صفحهٔ حمایت](https://blackestwhite.github.io/mehrno/#support) امکان انتخاب دارایی و شبکه، کپی نشانی عمومی و اسکن کد QR را دارد. تتر روی TON، ترون و اتریوم، USDT0 روی پالیگان و USDC روی بیس از گزینه‌ها هستند. [روش محاسبه و فهرست کامل نشانی‌ها](SUPPORT.md) را هم می‌توانید بدون اجرای جاوااسکریپت ببینید.
+
 ## ارتباط
 
 [کانال تلگرام](https://t.me/byakbari) · [تلگرام مهدی اکبری](https://t.me/blackestwhite) · [توییتر / ایکس](https://x.com/akbarithm)
@@ -47,6 +53,8 @@
 </div>
 
 ## Mehrno
+
+[Try Mehrno in your browser](https://blackestwhite.github.io/mehrno/) · [Support](https://blackestwhite.github.io/mehrno/#support)
 
 An open Persian text face for reading and correspondence. The first public preview includes four static weights, variable TTF and WOFF2 files, a Persian-digit variant and a printable specimen. See [installation](INSTALL.txt), [font license](OFL.txt), [sources](NOTICE.md) and [checksums](downloads/SHA256SUMS.txt).
 
@@ -68,5 +76,7 @@ shasum -a 256 -c downloads/SHA256SUMS.txt
 ```
 
 On macOS, `swift tests/coretext.swift fonts/ttf/*.ttf fonts/variable/*.ttf` also checks the Persian sample against Core Text. The font tests use HarfBuzz, FontTools, OpenType Sanitizer and sampled quadratic curves. They do not model every application or writing system.
+
+Run the offline receipt fixtures with Node 22 or newer using `node --test tests/receipts.mjs`. For the site, serve the repository root with `python -m http.server 8080 --bind 127.0.0.1`.
 
 The font and its sources are released under [SIL OFL 1.1](OFL.txt). The separate site and test code use [MIT](LICENSE-CODE).
